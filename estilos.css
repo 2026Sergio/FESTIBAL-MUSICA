@@ -1,0 +1,127 @@
+:root {
+    --verde-neon: rgb(25, 13, 70);
+    --magenta-neon: #ff00ff;
+    --fuente: 'Courier New', Courier, monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--fuente);
+    color: white;
+    background-image: url('festibal guatemala.png');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+/* HEADER FIJO (Sticky) */
+header {
+    background: rgba(0, 0, 0, 0.95);
+    color: var(--verde-neon);
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 3px solid var(--verde-neon);
+    
+    /* Esto hace que el menú se quede arriba al bajar */
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+}
+
+.navegacion__lista > .navegacion__item {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navegacion__enlace {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.navegacion__enlace:hover {
+    color: var(--magenta-neon);
+}
+
+/* Secciones */
+.seccion {
+    width: 85%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(5, 5, 5, 0.9);
+    border: 1px solid #333;
+    border-left: 10px solid var(--magenta-neon);
+}
+
+.articulo__img-titulo {
+    width: 100%;
+    border: 2px solid var(--verde-neon);
+    margin-bottom: 20px;
+}
+
+/* Patrocinadores (Sin Flexbox) */
+.patrocinadores-lista {
+    text-align: center;
+}
+
+.patrocinador {
+    display: inline-block;
+    width: 40%;
+    margin: 10px;
+    vertical-align: middle;
+    background: #000;
+    padding: 10px;
+}
+
+.patrocinador--principal {
+    width: 85%;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.patrocinador__img {
+    width: 100%;
+    height: auto;
+}
+
+/* Tablas e Inputs */
+.tabla-horarios {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-horarios td, .tabla-horarios th {
+    border: 1px solid #444;
+    padding: 10px;
+}
+
+.formulario-registro__entrada, .formulario-registro__seleccion {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #111;
+    color: var(--verde-neon);
+    border: 1px solid #444;
+}
+
+.formulario-registro__boton {
+    width: 100%;
+    padding: 15px;
+    background: transparent;
+    color: var(--verde-neon);
+    border: 2px solid var(--verde-neon);
+    cursor: pointer;
+}
+
+.pie-pagina {
+    text-align: center;
+    padding: 50px;
+    color: #444;
+}

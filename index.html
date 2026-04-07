@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MegaFestival 502 | Guatemala 2026</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="pagina-body">
+
+    <header class="encabezado">
+        <h1 class="encabezado__titulo">MEGAFESTIVAL 502</h1>
+        <nav class="navegacion">
+            <ul class="navegacion__lista">
+                <li class="navegacion__item"><a href="#inicio" class="navegacion__enlace">INICIO</a></li>
+                <li class="navegacion__item"><a href="#artistas" class="navegacion__enlace">ARTISTAS</a></li>
+                <li class="navegacion__item"><a href="#programacion" class="navegacion__enlace">HORARIOS</a></li>
+                <li class="navegacion__item"><a href="#registro" class="navegacion__enlace">TICKETS</a></li>
+                <li class="navegacion__item"><a href="#patrocinadores" class="navegacion__enlace">PATROCINADORES</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido-principal">
+        <section id="inicio" class="seccion seccion--hero">
+            <h2 class="seccion__subtitulo">EL MULTIVERSO MUSICAL</h2>
+            <article class="articulo">
+                <div class="articulo__multimedia">
+                    <img src="imagen para el titulo.jpeg" alt="MegaFestival 502" class="articulo__img-titulo">
+                </div>
+                <p class="articulo__texto">Bienvenidos a la experiencia neón definitiva en el corazón de Guatemala.</p>
+            </article>
+        </section>
+
+        <section id="artistas" class="seccion">
+            <h2 class="seccion__subtitulo">LIsta OFICIAL</h2>
+            <ul class="lista-artistas">
+                <li>Bruno Mars</li>
+                <li>The Weeknd</li>
+                <li>Daft Punk</li>
+                <li>Fidel Funes y su Marimba Orquesta</li>
+                <li>Modern Talking</li>
+                <li>David Guetta</li>
+                <li>Alan Walker</li>
+                <li>Martin Garrix</li>
+            </ul>
+        </section>
+
+        <section id="programacion" class="seccion">
+            <h2 class="seccion__subtitulo">HORARIOS</h2>
+            <table class="tabla-horarios">
+                <thead class="tabla-horarios__cabecera">
+                    <tr>
+                        <th>HORA</th>
+                        <th>ARTISTA</th>
+                        <th>ESCENARIO</th>
+                    </tr>
+                </thead>
+                <tbody class="tabla-horarios__cuerpo">
+                    <tr><td>22:00</td><td>The Weeknd</td><td>CYBER STAGE</td></tr>
+                    <tr><td>00:00</td><td>Bruno Mars</td><td>MAIN 502</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="registro" class="seccion">
+            <h2 class="seccion__subtitulo">REGISTRARSE</h2>
+            <form action="#" class="formulario-registro">
+                <div class="formulario-registro__grupo">
+                    <label for="nombre" class="formulario-registro__etiqueta">NOMBRE:</label>
+                    <input type="text" id="nombre" class="formulario-registro__entrada" required>
+                </div>
+                <div class="formulario-registro__grupo">
+                    <label for="nombre" class="formulario-registro__etiqueta">CORREO ELECTRONICO:</label>
+                    <input type="text" id="nombre" class="formulario-registro__entrada" required>
+                </div>
+                <div class="formulario-registro__grupo">
+                    <label for="tipo" class="formulario-registro__etiqueta">TICKET:</label>
+                    <select id="tipo" class="formulario-registro__seleccion">
+                        <option value="vip">VIP ORO</option>
+                        <option value="plat">PLATINUM</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="formulario-registro__boton">REGISTRARSE</button>
+            </form>
+        </section>
+<!--este apartado lo hice para colocar los patrocinadores, solo puse marcas genericas-->
+
+        <section id="patrocinadores" class="seccion">
+            <h2 class="seccion__subtitulo">PATROCINADORES</h2>
+            <div class="patrocinadores-lista">
+                <article class="patrocinador patrocinador--principal">
+                    <img src="gallo.jpg" alt="Gallo" class="patrocinador__img">
+                </article>
+                <article class="patrocinador">
+                    <img src="xl.jpg" alt="XL" class="patrocinador__img">
+                </article>
+                <article class="patrocinador">
+                    <img src="ronzacapa.webp" alt="Zacapa" class="patrocinador__img">
+                </article>
+                <article class="patrocinador">
+                    <img src="bamcobac.png" alt="BAC" class="patrocinador__img">
+                </article>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
